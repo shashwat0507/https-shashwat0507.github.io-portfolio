@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shashwat Shubham | Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:white;
+color:#333;
+line-height:1.6;
+}
+
+header{
+background:linear-gradient(135deg,#ff8c42,#ffb347);
+color:white;
+text-align:center;
+padding:80px 20px;
+position:relative;
+}
+
+.profile-img{
+width:170px;
+height:170px;
+border-radius:50%;
+object-fit:cover;
+border:6px solid white;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+h1{
+margin-top:20px;
+font-size:40px;
+letter-spacing:1px;
+}
+
+.tagline{
+margin-top:10px;
+opacity:0.9;
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:60px 20px;
+}
+
+h2{
+color:#ff7a00;
+margin-bottom:25px;
+font-size:28px;
+}
+
+.card{
+background:white;
+border-radius:15px;
+padding:25px;
+margin-bottom:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+transition:0.4s;
+border-left:5px solid #ff7a00;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 20px 40px rgba(0,0,0,0.15);
+}
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:20px;
+}
+
+.skill{
+background:linear-gradient(135deg,#fff3e8,#ffe0c7);
+padding:18px;
+border-radius:12px;
+text-align:center;
+font-weight:600;
+transition:0.4s;
+}
+
+.skill:hover{
+background:#ff8c42;
+color:white;
+transform:scale(1.05);
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:20px;
+}
+
+.service{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+transition:0.4s;
+border-top:4px solid #ff8c42;
+}
+
+.service:hover{
+transform:translateY(-8px);
+box-shadow:0 20px 35px rgba(0,0,0,0.15);
+}
+
+.contact-box{
+background:#fff3e8;
+padding:30px;
+border-radius:15px;
+text-align:center;
+}
+
+footer{
+margin-top:60px;
+background:#ff8c42;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<img src="profile.jpg" class="profile-img">
+
+<h1>Shashwat Shubham</h1>
+
+<p class="tagline">
+Creative Freelancer • Graphic Designer • Social Media Manager
+</p>
+
+</header>
+
+
+<section class="container">
+
+<h2>About Me</h2>
+
+<div class="card">
+
+<p>
+I am Shashwat Shubham, a creative professional working with the
+Health Department, Ministry of Health & Welfare, Bihar.
+
+Alongside my professional role, I work as a freelancer specializing in
+graphic design, social media content creation, presentation design,
+and digital campaigns.
+
+My goal is to combine creativity with purpose and create impactful
+digital experiences.
+</p>
+
+</div>
+
+</section>
+
+
+<section class="container">
+
+<h2>Skills</h2>
+
+<div class="skills">
+
+<div class="skill">Graphic Design</div>
+<div class="skill">Social Media Management</div>
+<div class="skill">Content Writing</div>
+<div class="skill">MS Office</div>
+<div class="skill">Presentation Design</div>
+<div class="skill">Data Entry</div>
+
+</div>
+
+</section>
+
+
+<section class="container">
+
+<h2>Services</h2>
+
+<div class="services">
+
+<div class="service">
+<h3>Graphic Designing</h3>
+<p>Social media creatives, posters, banners and campaign designs.</p>
+</div>
+
+<div class="service">
+<h3>Social Media Content</h3>
+<p>Captions, campaign planning and engagement focused content.</p>
+</div>
+
+<div class="service">
+<h3>Presentation Design</h3>
+<p>Professional PowerPoint presentations for campaigns and organizations.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="container">
+
+<h2>Contact</h2>
+
+<div class="contact-box">
+
+<p><b>Email:</b> shashwat.0592@gmail.com</p>
+
+</div>
+
+</section>
+
+
+<footer>
+
+© 2026 Shashwat Shubham | Creative Portfolio
+
+</footer>
+
+</body>
+</html>
